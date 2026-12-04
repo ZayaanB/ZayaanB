@@ -39,11 +39,11 @@ I'm a Computer Science and Statistics student at the **University of Toronto** (
 
 **Libraries & Frameworks**
 
-![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Django](https://skillicons.dev/icons?i=django) ![Express.js](https://skillicons.dev/icons?i=express) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![React](https://skillicons.dev/icons?i=react) ![Ember.js](https://skillicons.dev/icons?i=ember) <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlalchemy-dark.svg" height="48" alt="SQLAlchemy" title="SQLAlchemy" /> <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/ros-dark.svg" height="48" alt="ROS 2" title="ROS 2" />
+![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Django](https://skillicons.dev/icons?i=django) ![Express.js](https://skillicons.dev/icons?i=express) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![React](https://skillicons.dev/icons?i=react) <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlalchemy-dark.svg" height="48" alt="SQLAlchemy" title="SQLAlchemy" /> <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/ros-dark.svg" height="48" alt="ROS 2" title="ROS 2" />
 
 **Cloud & Databases**
 
-![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql) ![Redis](https://skillicons.dev/icons?i=redis) ![AWS](https://skillicons.dev/icons?i=aws) ![Azure](https://skillicons.dev/icons?i=azure) ![GCP](https://skillicons.dev/icons?i=gcp) ![Vercel](https://skillicons.dev/icons?i=vercel) ![Supabase](https://skillicons.dev/icons?i=supabase) ![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql) ![Redis](https://skillicons.dev/icons?i=redis) ![AWS](https://skillicons.dev/icons?i=aws) ![Azure](https://skillicons.dev/icons?i=azure) ![Vercel](https://skillicons.dev/icons?i=vercel) ![Supabase](https://skillicons.dev/icons?i=supabase) ![MongoDB](https://skillicons.dev/icons?i=mongodb)
 
 **Developer Tools**
 
@@ -85,12 +85,12 @@ A VS Code extension automating AI chat context continuity across developer envir
 |---|---|
 | **Stack** | TypeScript, VS Code Extension API |
 | **Scale** | 900+ downloads |
-| **Performance** | Recall improved from 67% to 93% on 8 synthetic cases, 30%+ summary compaction |
+| **Performance** | Recall improved from 67% to 93% on 8 synthetic cases, 13 relevant notes found with 19% fewer context bytes |
 | **Repository** | [github.com/ZayaanB](https://github.com/ZayaanB) |
 
 - Developed a VS Code extension with 900+ downloads that automates AI chat context sharing across environments.
 - Raised recall from 67% to 93% on 8 synthetic cases by combining lexical retrieval with weighted Dijkstra search.
-- Compacted chat summaries by 30%+ by designing a Markdown schema to pack more context into fewer tokens.
+- Found all 13 relevant notes with 19% fewer context bytes using keyword ranking over graph-based hybrid search.
 
 </details>
 
@@ -122,7 +122,7 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 **AMD** · Incoming Software Engineer Intern (GPU Software/HIP Runtime) · Markham, ON
 <br/>
 
-**Autodesk** · Incoming Software Developer Intern (Backend/Cloud Platform) · Toronto, ON
+**Autodesk** · Incoming Software Developer Intern (Backend Platform) · Toronto, ON
 <br/>
 
 <details>
@@ -136,7 +136,7 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 - Built Jira/GitHub connectors, APIs, and a dashboard for an AI tool that opened PRs for 90% of test tickets.
 - Prototyped row-level locks for concurrent bank imports, replacing 2 system-level locks to reduce contention.
 
-`Python` `FastAPI` `Ember.js` `Redis` `GCP`
+`Python` `FastAPI` `Redis`
 
 </details>
 
@@ -180,7 +180,7 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 - Optimized Meta OAuth token handling and storage, reducing token refresh failures by 40%+ for AI integrations.
 - Reduced system crashes and failed API calls by 85%+ by adding error handling and retries for failed requests.
 
-`Python` `FastAPI` `OAuth` `Google Cloud Platform`
+`Python` `FastAPI` `OAuth`
 
 </details>
 
