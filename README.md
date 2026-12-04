@@ -119,10 +119,10 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 
 ### 💼 Experience
 
-**AMD** · Incoming Software Engineer Intern (GPU Software/HIP Runtime) · `May 2027 – Aug 2027` · Markham, ON
+**AMD** · Incoming Software Engineer Intern (GPU Software/HIP Runtime) · Markham, ON
 <br/>
 
-**Autodesk** · Incoming Software Developer Intern (Backend/Cloud Platform) · `Jan 2027 – Apr 2027` · Toronto, ON
+**Autodesk** · Incoming Software Developer Intern (Backend/Cloud Platform) · Toronto, ON
 <br/>
 
 <details>
@@ -131,7 +131,7 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 `Sept 2026 – Present` · Toronto, ON
 
 - Shortened bank page load time by 86% (700ms to 100ms) by moving a blocking API request to the background.
-- Cut latency by 92% over 20 benchmark calls by caching invoices and paginated data in Redis with TTL and LRU.
+- Cut invoice and paginated-data latency by 92% in benchmarks by adding Redis caching with TTL and LRU eviction.
 - Shipped backend audit logging for 5 bank connection event types, giving users and Support clear connection history.
 - Built Jira/GitHub connectors, APIs, and a dashboard for an AI tool that opened PRs for 90% of test tickets.
 - Prototyped row-level locks for concurrent bank imports, replacing 2 system-level locks to reduce contention.
