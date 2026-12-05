@@ -132,9 +132,9 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 
 - Shortened bank page load time by 86% (700ms to 100ms) by moving a blocking API request to the background.
 - Cut invoice and paginated-data latency by 92% in benchmarks by adding Redis caching with TTL and LRU eviction.
+- Reduced CI/CD migration image overhead by 52% across 10 services by caching Docker images by content hash.
 - Shipped backend audit logging for 5 bank connection event types, giving users and Support clear connection history.
 - Built Jira/GitHub connectors, APIs, and a dashboard for an AI tool that opened PRs for 90% of test tickets.
-- Prototyped row-level locks for concurrent bank imports, replacing 2 system-level locks to reduce contention.
 
 `Python` `FastAPI` `Redis`
 
