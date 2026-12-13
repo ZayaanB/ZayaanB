@@ -67,10 +67,10 @@ An embedded C++20 storage engine with 16 on-disk shards and automatic file compa
 | **Reliability** | Confirmed writes survived 7 simulated crash scenarios, and 15 of 16 shards stayed readable during a simulated shard failure |
 | **Repository** | [github.com/ZayaanB](https://github.com/ZayaanB) |
 
-- Built a storage engine that splits data across 16 shards on disk and automatically merges files as they accumulate.
-- Increased throughput from 4.2K to 1.9M ops/sec on a 95% read workload by syncing writes in batches of 1,000.
+- Built a storage engine that splits data across 16 shards on disk and automatically merges files as they build up.
+- Increased throughput on a 95%-read workload from 4.2K to 1.9M ops/sec by syncing writes in batches of 1,000.
 - Preserved confirmed writes through 7 simulated crash scenarios by syncing checksummed write-ahead logs to disk.
-- Kept 15 of 16 shards readable during a simulated failure by isolating the affected shard and restoring it from backup.
+- Kept 15 of 16 shards readable during a simulated failure by isolating the bad shard and restoring it from backup.
 
 </details>
 
@@ -122,7 +122,7 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 **AMD** · Incoming Software Engineer Intern (GPU Software/HIP Runtime) · Markham, ON
 <br/>
 
-**Autodesk** · Incoming Software Developer Intern (Backend Platform) · Toronto, ON
+**Autodesk** · Incoming Software Developer Intern (Backend Platform) · Jan. 2027 – Apr. 2027 · Toronto, ON
 <br/>
 
 <details>
