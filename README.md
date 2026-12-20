@@ -119,16 +119,13 @@ An AI-powered clinical assistant automating patient intake with real-time comput
 
 ### 💼 Experience
 
-**AMD** · Incoming Software Engineer Intern (GPU Software/HIP Runtime) · Markham, ON
-<br/>
-
-**Autodesk** · Incoming Software Developer Intern (Backend Platform) · Jan. 2027 – Apr. 2027 · Toronto, ON
+**Autodesk** · Software Developer Intern (Backend Platform) · Jan. 2027 – Apr. 2027 · Toronto, ON
 <br/>
 
 <details>
 <summary><b>FreshBooks</b> · Software Developer Intern (Full Stack)</summary>
 
-`Sept 2026 – Present` · Toronto, ON
+`Sept 2026 – Dec. 2026` · Toronto, ON
 
 - Shortened bank page load time by 86% (700ms to 100ms) by moving a blocking API request to the background.
 - Cut invoice and paginated-data latency by 92% in benchmarks by adding Redis caching with TTL and LRU eviction.
